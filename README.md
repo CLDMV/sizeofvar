@@ -6,10 +6,10 @@ sizeofvar allows you to get a realistic memory size of any variable upon initial
 
 ## ✨ What's New
 
-### Latest: v2.0.0 (November 2026)
+### Latest: v1.1.2 (November 2026)
 
-- **`require()` returns the function** — the CommonJS entry is now the generic CLDMV shim. `require("@cldmv/sizeofvar")` is the `sizeofvar` function itself, with `.sizeofvar` and `.default` set on it, so `const sizeofvar = require(...)`, destructuring and `.default` all work. ESM `import` and the size heuristic are unchanged ([#82](https://github.com/CLDMV/sizeofvar/pull/82)).
-- [View full v2.0.0 Changelog](https://github.com/CLDMV/sizeofvar/blob/master/docs/changelog/v2/v2.0.0.md)
+- **Generic CommonJS shim and per-module build** — the CommonJS entry is now the generic CLDMV shim, and `dist/` is built one minified file per module instead of a single bundle. `require("@cldmv/sizeofvar")` still returns the `sizeofvar` function with `.default` and `.sizeofvar` set on it, and ESM `import` and the size heuristic are unchanged ([#82](https://github.com/CLDMV/sizeofvar/pull/82), [#86](https://github.com/CLDMV/sizeofvar/pull/86)).
+- [View full v1.1.2 Changelog](https://github.com/CLDMV/sizeofvar/blob/master/docs/changelog/v1/v1.1.2.md)
 
 ### Recent Releases
 
