@@ -1,6 +1,6 @@
 {
 	"version": 1,
-	"commit": "58d1efd362b5ef3396697e0843fcc90cce1ad754",
+	"commit": "ad0c36d44beeee98e9e9f98ec3c1acfe524f593c",
 	"files": {
 		"src/index.mjs": {
 			"sizeofvar": [
