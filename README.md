@@ -8,7 +8,7 @@ sizeofvar allows you to get a realistic memory size of any variable upon initial
 
 ### Latest: v2.0.0 (November 2026)
 
-- **`require()` returns the bare function** — the CommonJS entry is now the generic CLDMV shim. `require("@cldmv/sizeofvar")` is still the `sizeofvar` function, but the `.sizeofvar` and `.default` properties v1.x attached to it are gone: use `const sizeofvar = require("@cldmv/sizeofvar")` instead of destructuring or `.default`. ESM `import` and the size heuristic are unchanged ([#82](https://github.com/CLDMV/sizeofvar/pull/82)).
+- **`require()` returns the function** — the CommonJS entry is now the generic CLDMV shim. `require("@cldmv/sizeofvar")` is the `sizeofvar` function itself, with `.sizeofvar` and `.default` set on it, so `const sizeofvar = require(...)`, destructuring and `.default` all work. ESM `import` and the size heuristic are unchanged ([#82](https://github.com/CLDMV/sizeofvar/pull/82)).
 - [View full v2.0.0 Changelog](https://github.com/CLDMV/sizeofvar/blob/master/docs/changelog/v2/v2.0.0.md)
 
 ### Recent Releases
@@ -50,7 +50,7 @@ const sizeofvar = require("@cldmv/sizeofvar");
 console.log(sizeofvar([1, 2, 3]));
 ```
 
-`require()` returns the `sizeofvar` function itself, with no attached properties, so `const { sizeofvar } = require(...)` and `require(...).default` no longer work; use `const sizeofvar = require(...)`. The package is ESM, and the CommonJS entry loads it through Node's `require(esm)`, which is why `require()` needs Node.js `^20.19.0 || >=22.13.0`. On older versions, load it with `import()`.
+`require()` returns the `sizeofvar` function itself, with `.default` and `.sizeofvar` set on it, so `const sizeofvar = require(...)`, `const { sizeofvar } = require(...)` and `require(...).default` all work. The package is ESM, and the CommonJS entry loads it through Node's `require(esm)`, which is why `require()` needs Node.js `^20.19.0 || >=22.13.0`. On older versions, load it with `import()`.
 
 Only the package root is exported. Deep imports such as `@cldmv/sizeofvar/sizeofvar.js` no longer resolve.
 
