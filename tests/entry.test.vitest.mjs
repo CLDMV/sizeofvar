@@ -15,7 +15,7 @@
 
 /**
  * @fileoverview Checks the source entry points: the ESM default and named exports are the same function, and the CJS
- * entry src/index.cjs (loaded through `require`) returns that function with no attached properties.
+ * entry src/index.cjs (loaded through `require`) returns that function with `.default` and `.sizeofvar` on it.
  * The package name resolves to src/ here because the suite runs with the `sizeofvar-dev` condition.
  */
 import { createRequire } from "node:module";
@@ -46,12 +46,16 @@ describe("ESM entry", () => {
 describe("CJS entry (src/index.cjs)", () => {
 	const cjs = require("../src/index.cjs");
 
-	it("is the function itself, with no .sizeofvar or .default alias properties", () => {
+	it("is the ESM default function, with .default and .sizeofvar pointing at it", () => {
 		expect(typeof cjs).toBe("function");
 		expect(cjs.name).toBe("sizeofvar");
-		expect(cjs.sizeofvar).toBeUndefined();
-		expect(cjs.default).toBeUndefined();
-		expect(Object.keys(cjs)).toEqual([]);
+		// require() loads the native ESM instance, which is separate from the one vitest imports above.
+		const native = require("../src/index.mjs");
+		expect(cjs).toBe(native.default);
+		expect(cjs.default).toBe(cjs);
+		expect(cjs.sizeofvar).toBe(cjs);
+		const { sizeofvar: destructured } = cjs;
+		expect(destructured).toBe(cjs);
 	});
 
 	it("returns the same results as the ESM default export", () => {
