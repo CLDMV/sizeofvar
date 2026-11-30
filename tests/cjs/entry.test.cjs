@@ -1,13 +1,13 @@
 /**
  *
  *	@Project: @cldmv/sizeofvar
- *	@Filename: /tests/cjs/entry.test.cjs
+ *	@Filename: tests/cjs/entry.test.cjs
  *	@Date: 2026-11-01T12:08:00-08:00 (1793563680)
  *	@Author: Nate Corcoran <CLDMV>
  *	@Email: <Shinrai@users.noreply.github.com>
  *	-----
  *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
- *	@Last modified time: 2026-11-01T16:30:32-08:00 (1793579432)
+ *	@Last modified time: 2026-11-28T10:01:00-08:00 (1795888860)
  *	-----
  *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
  *
@@ -15,7 +15,7 @@
 
 /**
  * @fileoverview Checks the built dist/ output: dist/index.cjs is the function exported by dist/index.mjs, with
- * `.sizeofvar` and `.default` pointing at it, and returns the same results. Run after `npm run build` (see `test:dist`).
+ * `.sizeofvar` and `.default` pointing at it, and returns the same results. Run after `npm run build` (see `test:cjs`).
  */
 "use strict";
 
@@ -46,6 +46,22 @@ test("dist/index.cjs returns the same results as the ESM default export", async 
 	for (const value of samples) {
 		assert.equal(cjs(value), esm.default(value));
 	}
+});
+
+test("dist/index.cjs carries .default and .sizeofvar in a fresh process", () => {
+	const res = spawnSync(
+		process.execPath,
+		[
+			"-e",
+			`const f = require(${JSON.stringify(path.join(dist, "index.cjs"))});
+import(${JSON.stringify(pathToFileURL(path.join(dist, "index.mjs")).href)}).then((m) => {
+	console.log(JSON.stringify([typeof f, f === m.default, f.default === f, f.sizeofvar === f]));
+});`
+		],
+		{ encoding: "utf8" }
+	);
+	assert.equal(res.status, 0, res.stderr);
+	assert.equal(res.stdout.trim(), JSON.stringify(["function", true, true, true]));
 });
 
 test("dist/index.cjs is a verbatim copy of src/index.cjs", () => {

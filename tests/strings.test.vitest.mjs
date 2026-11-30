@@ -1,13 +1,13 @@
 /**
  *
  *	@Project: @cldmv/sizeofvar
- *	@Filename: /tests/strings.test.vitest.mjs
+ *	@Filename: tests/strings.test.vitest.mjs
  *	@Date: 2026-08-02T23:40:06-07:00 (1785739206)
  *	@Author: Nate Corcoran <CLDMV>
  *	@Email: <Shinrai@users.noreply.github.com>
  *	-----
  *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
- *	@Last modified time: 2026-11-01T12:10:04-08:00 (1793563804)
+ *	@Last modified time: 2026-11-28T10:01:01-08:00 (1795888861)
  *	-----
  *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
  *
@@ -26,7 +26,7 @@
  * matters for the +8 term. That asymmetry is verified explicitly below.
  */
 import { describe, it, expect } from "vitest";
-import sizeofvar from "../src/index.mjs";
+import sizeofvar from "@cldmv/sizeofvar";
 
 describe("sizeofvar: string, top-level (level 0)", () => {
 	it("empty string sizes to 152", () => {
