@@ -1,0 +1,38 @@
+{
+	"version": 1,
+	"commit": "0948e581ccbe50f0178d74c8d6b890f8df376906",
+	"files": {
+		"src/index.mjs": {
+			"sizeofvar": [
+				"tests/arrays.test.vitest.mjs",
+				"tests/booleans.test.vitest.mjs",
+				"tests/edge-types.test.vitest.mjs",
+				"tests/entry.test.vitest.mjs",
+				"tests/numbers.test.vitest.mjs",
+				"tests/objects.test.vitest.mjs",
+				"tests/random-properties.test.vitest.mjs",
+				"tests/strings.test.vitest.mjs"
+			],
+			"(anonymous_1)": [
+				"tests/arrays.test.vitest.mjs",
+				"tests/booleans.test.vitest.mjs",
+				"tests/edge-types.test.vitest.mjs",
+				"tests/entry.test.vitest.mjs",
+				"tests/numbers.test.vitest.mjs",
+				"tests/objects.test.vitest.mjs",
+				"tests/random-properties.test.vitest.mjs",
+				"tests/strings.test.vitest.mjs"
+			],
+			"(anonymous_2)": [
+				"tests/arrays.test.vitest.mjs",
+				"tests/booleans.test.vitest.mjs",
+				"tests/edge-types.test.vitest.mjs",
+				"tests/entry.test.vitest.mjs",
+				"tests/numbers.test.vitest.mjs",
+				"tests/objects.test.vitest.mjs",
+				"tests/random-properties.test.vitest.mjs",
+				"tests/strings.test.vitest.mjs"
+			]
+		}
+	}
+}
