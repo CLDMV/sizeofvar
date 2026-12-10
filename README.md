@@ -8,7 +8,7 @@ sizeofvar allows you to get a realistic memory size of any variable upon initial
 
 ### Latest: v1.1.3 (December 2026)
 
-- **Dev tooling bump, no runtime change** — `@cldmv/fix-headers` 2.6.4, `@cldmv/configs` 1.7.0 and `@cldmv/vitest-runner` 1.11.7, plus the `mark-implemented-dev` workflow and a `cla.yml` sync ([#90](https://github.com/CLDMV/sizeofvar/pull/90), [#92](https://github.com/CLDMV/sizeofvar/pull/92), [#93](https://github.com/CLDMV/sizeofvar/pull/93)). The published package is unchanged.
+- **Dev tooling bump, no runtime change** — `@cldmv/fix-headers` 2.6.4, `@cldmv/configs` 1.7.0 and `@cldmv/vitest-runner` 2.0.0, plus the `mark-implemented-dev` workflow and a `cla.yml` sync ([#90](https://github.com/CLDMV/sizeofvar/pull/90), [#92](https://github.com/CLDMV/sizeofvar/pull/92), [#93](https://github.com/CLDMV/sizeofvar/pull/93), [#95](https://github.com/CLDMV/sizeofvar/pull/95)). The published package is unchanged.
 - [View full v1.1.3 Changelog](https://github.com/CLDMV/sizeofvar/blob/master/docs/changelog/v1/v1.1.3.md)
 
 ### Recent Releases
