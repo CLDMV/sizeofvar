@@ -1,3 +1,18 @@
+/**
+ *
+ *	@Project: @cldmv/sizeofvar
+ *	@Filename: types/src/index.d.mts
+ *	@Date: 2018-03-01T23:13:55-08:00 (1519974835)
+ *	@Author: Nate Corcoran <CLDMV>
+ *	@Email: <Shinrai@users.noreply.github.com>
+ *	-----
+ *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
+ *	@Last modified time: 2026-11-28T10:01:00-08:00 (1795888860)
+ *	-----
+ *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
+ *
+ */
+
 export default sizeofvar;
 /**
  *

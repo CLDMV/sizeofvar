@@ -6,17 +6,17 @@ sizeofvar allows you to get a realistic memory size of any variable upon initial
 
 ## ✨ What's New
 
-### Latest: v1.1.2 (November 2026)
+### Latest: v1.1.3 (December 2026)
 
-- **Generic CommonJS shim and per-module build** — the CommonJS entry is now the generic CLDMV shim, and `dist/` is built one minified file per module instead of a single bundle. `require("@cldmv/sizeofvar")` still returns the `sizeofvar` function with `.default` and `.sizeofvar` set on it, and ESM `import` and the size heuristic are unchanged ([#82](https://github.com/CLDMV/sizeofvar/pull/82), [#86](https://github.com/CLDMV/sizeofvar/pull/86)).
-- [View full v1.1.2 Changelog](https://github.com/CLDMV/sizeofvar/blob/master/docs/changelog/v1/v1.1.2.md)
+- **Dev tooling bump, no runtime change** — `@cldmv/fix-headers` 2.6.4, `@cldmv/configs` 1.7.0 and `@cldmv/vitest-runner` 2.0.0, plus the `mark-implemented-dev` workflow and a `cla.yml` sync ([#90](https://github.com/CLDMV/sizeofvar/pull/90), [#92](https://github.com/CLDMV/sizeofvar/pull/92), [#93](https://github.com/CLDMV/sizeofvar/pull/93), [#95](https://github.com/CLDMV/sizeofvar/pull/95)). The published package is unchanged.
+- [View full v1.1.3 Changelog](https://github.com/CLDMV/sizeofvar/blob/master/docs/changelog/v1/v1.1.3.md)
 
 ### Recent Releases
 
+- **v1.1.2** (November 2026) — generic CommonJS shim and a per-module `dist/` build; `require()` still returns the `sizeofvar` function and the size heuristic is unchanged ([Changelog](https://github.com/CLDMV/sizeofvar/blob/master/docs/changelog/v1/v1.1.2.md))
 - **v1.1.1** (November 2026) — `engines.node` set to the runtime floor (`>=16.0.0`), with the 22.22.0 toolchain floor moved to `devEngines`; size heuristic unchanged ([Changelog](https://github.com/CLDMV/sizeofvar/blob/master/docs/changelog/v1/v1.1.1.md))
 - **v1.1.0** (November 2026) — ESM with a CommonJS entry, tsup build and TypeScript declarations; only the package root exported; size heuristic unchanged ([Changelog](https://github.com/CLDMV/sizeofvar/blob/master/docs/changelog/v1/v1.1.0.md))
 - **v1.0.14** (October 2026) — dev-dependency patch: `vitest` and `@vitest/coverage-v8` 5.0.3; no runtime change ([Changelog](https://github.com/CLDMV/sizeofvar/blob/master/docs/changelog/v1/v1.0.14.md))
-- **v1.0.13** (October 2026) — dev-tooling bumps: `@cldmv/fix-headers` 2.2.0, `@cldmv/configs` 1.2.4 and `@cldmv/vitest-runner` 1.5.3; no file header changed ([Changelog](https://github.com/CLDMV/sizeofvar/blob/master/docs/changelog/v1/v1.0.13.md))
 
 📚 **For complete version history and detailed release notes, see the [docs/changelog/](https://github.com/CLDMV/sizeofvar/tree/master/docs/changelog/) folder.**
 
