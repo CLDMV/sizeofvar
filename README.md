@@ -8,7 +8,7 @@ sizeofvar allows you to get a realistic memory size of any variable upon initial
 
 ### Latest: v1.1.4 (December 2026)
 
-- **Dev tooling bump, no runtime change** — `@cldmv/vitest-runner` 2.2.1, `@cldmv/configs` 1.7.1 and `@eslint/markdown` 9.0.0 ([#97](https://github.com/CLDMV/sizeofvar/pull/97), [#99](https://github.com/CLDMV/sizeofvar/pull/99), [#100](https://github.com/CLDMV/sizeofvar/pull/100)). 2.2.1 makes `flatted` a dependency of the runner, so coverage no longer depends on another package hoisting it. The published package is unchanged.
+- **Dev tooling bump, no runtime change** — `@cldmv/vitest-runner` 2.2.2, `@cldmv/configs` 1.7.1 and `@eslint/markdown` 9.0.0 ([#97](https://github.com/CLDMV/sizeofvar/pull/97), [#99](https://github.com/CLDMV/sizeofvar/pull/99), [#100](https://github.com/CLDMV/sizeofvar/pull/100), [#102](https://github.com/CLDMV/sizeofvar/pull/102)). The runner now loads `flatted` from its own dependencies and passes a `--config` through to the coverage merge. The published package is unchanged.
 - [View full v1.1.4 Changelog](https://github.com/CLDMV/sizeofvar/blob/master/docs/changelog/v1/v1.1.4.md)
 
 ### Recent Releases
