@@ -6,17 +6,17 @@ sizeofvar allows you to get a realistic memory size of any variable upon initial
 
 ## ✨ What's New
 
-### Latest: v1.1.4 (December 2026)
+### Latest: v1.1.5 (December 2026)
 
-- **Dev tooling bump, no runtime change** — `@cldmv/vitest-runner` 2.2.2, `@cldmv/configs` 1.7.1 and `@eslint/markdown` 9.0.0 ([#97](https://github.com/CLDMV/sizeofvar/pull/97), [#99](https://github.com/CLDMV/sizeofvar/pull/99), [#100](https://github.com/CLDMV/sizeofvar/pull/100), [#102](https://github.com/CLDMV/sizeofvar/pull/102)). The runner now loads `flatted` from its own dependencies and passes a `--config` through to the coverage merge. The published package is unchanged.
-- [View full v1.1.4 Changelog](https://github.com/CLDMV/sizeofvar/blob/master/docs/changelog/v1/v1.1.4.md)
+- **Dev tooling only** — `@cldmv/fix-headers` 2.9.0, `@cldmv/configs` 1.8.1 and `@cldmv/vitest-runner` 2.2.4 ([#104](https://github.com/CLDMV/sizeofvar/pull/104), [#106](https://github.com/CLDMV/sizeofvar/pull/106), [#107](https://github.com/CLDMV/sizeofvar/pull/107), [#108](https://github.com/CLDMV/sizeofvar/pull/108), [#109](https://github.com/CLDMV/sizeofvar/pull/109), [#111](https://github.com/CLDMV/sizeofvar/pull/111)). The pre-commit hook also installs from a git worktree. No runtime code changed.
+- [View full v1.1.5 Changelog](https://github.com/CLDMV/sizeofvar/blob/master/docs/changelog/v1/v1.1.5.md)
 
 ### Recent Releases
 
+- **v1.1.4** (December 2026) — dev tooling bump (`@cldmv/vitest-runner` 2.2.2, `@cldmv/configs` 1.7.1, `@eslint/markdown` 9.0.0); no runtime change ([Changelog](https://github.com/CLDMV/sizeofvar/blob/master/docs/changelog/v1/v1.1.4.md))
 - **v1.1.3** (December 2026) — Dev tooling bump (`@cldmv/fix-headers` 2.6.4, `@cldmv/configs` 1.7.0, `@cldmv/vitest-runner` 2.0.2) plus the `mark-implemented-dev` workflow and a `cla.yml` sync; no runtime change ([Changelog](https://github.com/CLDMV/sizeofvar/blob/master/docs/changelog/v1/v1.1.3.md))
 - **v1.1.2** (November 2026) — generic CommonJS shim and a per-module `dist/` build; `require()` still returns the `sizeofvar` function and the size heuristic is unchanged ([Changelog](https://github.com/CLDMV/sizeofvar/blob/master/docs/changelog/v1/v1.1.2.md))
 - **v1.1.1** (November 2026) — `engines.node` set to the runtime floor (`>=16.0.0`), with the 22.22.0 toolchain floor moved to `devEngines`; size heuristic unchanged ([Changelog](https://github.com/CLDMV/sizeofvar/blob/master/docs/changelog/v1/v1.1.1.md))
-- **v1.1.0** (November 2026) — ESM with a CommonJS entry, tsup build and TypeScript declarations; only the package root exported; size heuristic unchanged ([Changelog](https://github.com/CLDMV/sizeofvar/blob/master/docs/changelog/v1/v1.1.0.md))
 
 📚 **For complete version history and detailed release notes, see the [docs/changelog/](https://github.com/CLDMV/sizeofvar/tree/master/docs/changelog/) folder.**
 
